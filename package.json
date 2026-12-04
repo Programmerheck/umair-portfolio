@@ -1,0 +1,14 @@
+{
+  "name": "umair-ahmad-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A fast, responsive, dark editorial portfolio for Umair Ahmad — full-stack web developer.",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "npx serve dist"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "html-minifier-terser": "^7.2.0"
+  }
+}
