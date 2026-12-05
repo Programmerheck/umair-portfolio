@@ -11,14 +11,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://portfolio-umairahmad.netlify.app/" />
   <meta property="og:title" content="Umair Ahmad — Full-Stack Web Developer" />
-  <meta property="og:description" content="I build complete web products end to end — from database schemas and secure APIs to interfaces that feel effortless." />
+  <meta property="og:description" content="Full-stack developer who ships complete business platforms end to end — HRM, school portals and Stripe payments with Laravel, React and Node." />
   <meta property="og:image" content="https://portfolio-umairahmad.netlify.app/assets/img/og-cover.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Umair Ahmad — Full-Stack Web Developer" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Umair Ahmad — Full-Stack Web Developer" />
-  <meta name="twitter:description" content="I build complete web products end to end — from database schemas and secure APIs to interfaces that feel effortless." />
+  <meta name="twitter:description" content="Full-stack developer who ships complete business platforms end to end — HRM, school portals and Stripe payments with Laravel, React and Node." />
   <meta name="twitter:image" content="https://portfolio-umairahmad.netlify.app/assets/img/og-cover.jpg" />
   <link rel="canonical" href="https://portfolio-umairahmad.netlify.app/" />
 
@@ -112,8 +112,9 @@
           </h1>
 
           <p class="hero__lede reveal">
-            I'm <strong>Umair Ahmad</strong> — I build complete web products end to end,
-            turning database schemas and secure APIs into interfaces that feel effortless.
+            I'm <strong>Umair Ahmad</strong> — a full-stack developer who ships complete business
+            platforms end to end: database design, secure Laravel and Node APIs, and interfaces that
+            feel effortless. HRM, school portals and Stripe payments, built and maintained by me.
           </p>
 
           <div class="hero__actions reveal">
@@ -124,6 +125,10 @@
             <a class="btn btn--ghost" href="assets/Umair-Ahmad-CV.pdf" download data-magnetic>
               Download CV
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="https://github.com/Programmerheck" target="_blank" rel="noopener" data-magnetic>
+              GitHub profile
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m8 9-4 3 4 3m8-6 4 3-4 3M14 5l-4 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
           </div>
 
@@ -187,12 +192,12 @@
         <div class="section-head">
           <p class="kicker reveal"><span class="kicker__num">01</span><span class="kicker__line"></span>Selected work</p>
           <h2 class="section-title reveal">Business systems,<br /><em>built to last.</em></h2>
-          <p class="section-sub reveal">Not just screens — complete products with authentication, role-based access, payments and real data models. Here are a few I've designed and shipped.</p>
+          <p class="section-sub reveal">Not just screens — complete products with authentication, role-based access, payments and real data models. Every featured build links to its public source on GitHub.</p>
         </div>
 
         <div class="work-grid">
           <!-- HRM -->
-          <article class="project project--wide reveal">
+          <article class="project project--featured reveal">
             <a class="project__media" href="https://github.com/Programmerheck/hrm" target="_blank" rel="noopener" aria-label="Open the HRM System repository on GitHub">
               <img src="assets/img/hrm.webp" alt="HRM Portal dashboard showing workforce, payroll and attendance summaries" width="1600" height="745" loading="lazy" />
               <span class="project__view">View repository
@@ -206,11 +211,17 @@
               <ul class="tags">
                 <li>Laravel</li><li>PHP</li><li>MySQL</li><li>Blade</li><li>Bootstrap</li>
               </ul>
+              <div class="project__links">
+                <a class="project__link" href="https://github.com/Programmerheck/hrm" target="_blank" rel="noopener">
+                  GitHub repository
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
           <!-- HackSafe -->
-          <article class="project reveal">
+          <article class="project project--half reveal">
             <a class="project__media" href="https://github.com/Programmerheck/Hacksafe-" target="_blank" rel="noopener" aria-label="Open the HackSafe repository on GitHub">
               <img src="assets/img/hacksafe.webp" alt="HackSafe SIEM cockpit with live security logs, threat severity and authentication events" width="1600" height="749" loading="lazy" />
               <span class="project__view">View repository
@@ -224,11 +235,17 @@
               <ul class="tags">
                 <li>TypeScript</li><li>React</li><li>Real-time</li><li>Security</li>
               </ul>
+              <div class="project__links">
+                <a class="project__link" href="https://github.com/Programmerheck/Hacksafe-" target="_blank" rel="noopener">
+                  GitHub repository
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
           <!-- School -->
-          <article class="project reveal">
+          <article class="project project--half reveal">
             <a class="project__media" href="https://github.com/Programmerheck/school-management" target="_blank" rel="noopener" aria-label="Open the School Management repository on GitHub">
               <img src="assets/img/school.webp" alt="Al Noor Public School portal with student, parent, teacher and admin sign-in options" width="1600" height="742" loading="lazy" />
               <span class="project__view">View repository
@@ -242,6 +259,12 @@
               <ul class="tags">
                 <li>Laravel</li><li>MySQL</li><li>Blade</li><li>Role-based access</li>
               </ul>
+              <div class="project__links">
+                <a class="project__link" href="https://github.com/Programmerheck/school-management" target="_blank" rel="noopener">
+                  GitHub repository
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
@@ -258,6 +281,41 @@
               <ul class="tags">
                 <li>React</li><li>Dashboard UI</li><li>Data viz</li><li>AI</li>
               </ul>
+              <div class="project__links">
+                <span class="project__link project__link--muted">Interface concept · design study</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Stripe -->
+          <article class="project reveal">
+            <div class="project__media project__media--terminal">
+              <div class="terminal" aria-hidden="true">
+                <div class="terminal__bar"><i></i><i></i><i></i><span>checkout.js</span></div>
+                <pre><code><span class="c-key">const</span> session = <span class="c-var">stripe</span>.checkout.sessions.create({
+  mode: <span class="c-str">"payment"</span>,
+  line_items: cart,
+  success_url: <span class="c-str">"/orders/paid"</span>,
+});
+
+<span class="c-var">stripe</span>.webhooks.constructEvent(
+  payload, signature, secret
+);</code></pre>
+              </div>
+            </div>
+            <div class="project__body">
+              <div class="project__top"><span class="project__index">05</span><span class="project__year">2026 · Payments</span></div>
+              <h3 class="project__title"><a href="https://github.com/Programmerheck/Stripe-integration-in-Laravel" target="_blank" rel="noopener">Stripe Checkout</a></h3>
+              <p class="project__desc">The payment layer behind these systems: Stripe Checkout Sessions, webhook signature verification and order status tracked in MySQL.</p>
+              <ul class="tags">
+                <li>Laravel</li><li>Stripe API</li><li>Webhooks</li><li>MySQL</li>
+              </ul>
+              <div class="project__links">
+                <a class="project__link" href="https://github.com/Programmerheck/Stripe-integration-in-Laravel" target="_blank" rel="noopener">
+                  GitHub repository
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
             </div>
           </article>
         </div>
@@ -275,17 +333,6 @@
               </span>
               <span class="more-item__meta">UI clone</span>
             </div>
-
-            <a class="more-item" href="https://github.com/Programmerheck/Stripe-integration-in-Laravel" target="_blank" rel="noopener">
-              <span class="more-item__thumb more-item__thumb--mono" aria-hidden="true">S</span>
-              <span class="more-item__body">
-                <strong>Stripe Payment Integration</strong>
-                <em>Checkout sessions · Webhooks · Laravel</em>
-              </span>
-              <span class="more-item__arrow">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-            </a>
 
             <a class="more-item" href="https://github.com/Programmerheck/React-All" target="_blank" rel="noopener">
               <span class="more-item__thumb more-item__thumb--mono" aria-hidden="true">R</span>
@@ -314,8 +361,8 @@
           <p class="kicker reveal"><span class="kicker__num">02</span><span class="kicker__line"></span>About me</p>
           <h2 class="section-title reveal">Engineer's mind,<br /><em>designer's eye.</em></h2>
           <div class="about__copy reveal">
-            <p>I'm a full-stack web developer based in Peshawar, Pakistan. I work across Laravel and the MERN stack, building everything from HR platforms and school portals to Stripe-powered checkout flows. I care about the parts users never see — clean schemas, secure APIs, sensible validation — as much as the parts they do.</p>
-            <p>Before code, I spent my days producing 2D and 3D drawings on a live G+8 construction project. That background shaped how I work: measure twice, document clearly and ship on time. These days I'm a web developer at <a href="https://encodertechs.com" target="_blank" rel="noopener">Encoder Technologies</a> and a 2026 NITSEP Full Stack Web Engineer graduate.</p>
+            <p>I'm a full-stack web developer based in Peshawar, Pakistan, building business software with Laravel, React and Node.js. I've delivered an HRM platform, a multi-role school portal and Stripe payment flows — owning the database schema, the secure APIs and the interface, not just one slice of the stack.</p>
+            <p>My route into code started on a construction site: I produced 2D and 3D drawings for a live G+8 project, which taught me to measure twice, document clearly and ship on schedule. Today I work full-time as a web developer at <a href="https://encodertechs.com" target="_blank" rel="noopener">Encoder Technologies</a>, continue drafting support for that project, and completed the NITSEP Full Stack Web Engineer programme in June 2026.</p>
           </div>
           <div class="about__actions reveal">
             <a class="link-arrow" href="assets/Umair-Ahmad-CV.pdf" download>
@@ -340,8 +387,8 @@
               <span class="stat__label">Years professional dev</span>
             </div>
             <div class="stat">
-              <span class="stat__num" data-count="6">6</span>
-              <span class="stat__label">Certifications earned</span>
+              <span class="stat__num" data-count="9">9</span>
+              <span class="stat__label">Credentials earned</span>
             </div>
             <div class="stat">
               <span class="stat__num" data-count="3">3</span>
@@ -422,27 +469,28 @@
 
         <div class="timeline">
           <article class="timeline__item reveal">
-            <div class="timeline__date">2026 — Present<span>Full-time</span></div>
+            <div class="timeline__date">2026 — Present<span>Full-time · Primary role</span></div>
             <div class="timeline__body">
               <h3>Web Developer <span>· Encoder Technologies</span></h3>
               <ul>
-                <li>Design and build full-stack business applications with Laravel, PHP (OOP), React, Node.js, MySQL and MongoDB.</li>
-                <li>Deliver complete systems such as HRM and School Management — from database schema to production UI.</li>
-                <li>Integrate Stripe for secure payments, including checkout sessions and webhook-based confirmation.</li>
-                <li>Build secure REST APIs with authentication, role-based access and validation, following MVC and clean-code practices.</li>
-                <li>Craft responsive, accessible interfaces with Tailwind CSS, Bootstrap and shadcn/ui.</li>
+                <li>Delivered a complete HRM platform — employees, departments, attendance and leave requests — with role-based access for admins, HR and employees.</li>
+                <li>Built a multi-role school management system covering students, teachers, classes, attendance and results on a structured relational MySQL schema.</li>
+                <li>Shipped Stripe payments end to end: Checkout Sessions, webhook signature verification and payment status persisted in MySQL.</li>
+                <li>Developed secure REST APIs with authentication, authorisation and server-side validation across Laravel, Node.js and Express.</li>
+                <li>Turned designs into responsive, accessible interfaces with Tailwind CSS, Bootstrap and shadcn/ui, shipped through Git and GitHub.</li>
               </ul>
             </div>
           </article>
 
           <article class="timeline__item reveal">
-            <div class="timeline__date">Mar 2024 — Present<span>Drafting</span></div>
+            <div class="timeline__date">Mar 2024 — Present<span>Ongoing · Drafting</span></div>
             <div class="timeline__body">
               <h3>AutoCAD Operator <span>· M/S Muhammad Nowshad &amp; Sons</span></h3>
               <ul>
                 <li>Produce 2D and 3D drawings and technical drafting support for the Block 1 &amp; 3 (G+8) construction project in Peshawar.</li>
-                <li>Collaborate closely with the engineering team to deliver accurate drawings on schedule.</li>
+                <li>Work directly with the engineering team to deliver accurate drawings on schedule.</li>
               </ul>
+              <p class="timeline__note">Continues alongside my full-time web development role.</p>
             </div>
           </article>
 
@@ -462,15 +510,18 @@
         <div class="credentials reveal">
           <div class="credentials__head">
             <h3>Education &amp; credentials</h3>
-            <span>06 items</span>
+            <span>09 items</span>
           </div>
           <div class="credentials__grid">
-            <div class="credential"><span class="credential__index">01</span><div><strong>Full Stack Web Engineer</strong><em>NITSEP · 2026</em></div></div>
-            <div class="credential"><span class="credential__index">02</span><div><strong>Diploma in Information Technology</strong><em>KP BTE Peshawar · 2024</em></div></div>
-            <div class="credential"><span class="credential__index">03</span><div><strong>AutoCAD 2D &amp; 3D</strong><em>Certificate of Completion · 2024</em></div></div>
-            <div class="credential"><span class="credential__index">04</span><div><strong>Certified Ethical Hacking</strong><em>CEH · 2024</em></div></div>
-            <div class="credential"><span class="credential__index">05</span><div><strong>Introduction to MS Excel</strong><em>Simplilearn SkillUp · 2024</em></div></div>
-            <div class="credential"><span class="credential__index">06</span><div><strong>Google Soft Skills Program</strong><em>PAFLA · 2024</em></div></div>
+            <div class="credential"><span class="credential__index">01</span><div><strong>Full Stack Web Engineer</strong><em>NITSEP · Jun 2026</em></div></div>
+            <div class="credential"><span class="credential__index">02</span><div><strong>Diploma in Information Technology</strong><em>Govt. College of Management Sciences, Wari · 2024</em></div></div>
+            <div class="credential"><span class="credential__index">03</span><div><strong>Intermediate (Pre-Engineering)</strong><em>BISE Malakand · Dec 2023</em></div></div>
+            <div class="credential"><span class="credential__index">04</span><div><strong>Secondary School Certificate</strong><em>BISE Mardan · Feb 2024</em></div></div>
+            <div class="credential"><span class="credential__index">05</span><div><strong>AutoCAD 2D &amp; 3D</strong><em>Certificate of Completion · Feb 2024</em></div></div>
+            <div class="credential"><span class="credential__index">06</span><div><strong>Certified Ethical Hacking</strong><em>CEH · Apr 2024</em></div></div>
+            <div class="credential"><span class="credential__index">07</span><div><strong>Introduction to MS Excel</strong><em>Simplilearn SkillUp · Sep 2024</em></div></div>
+            <div class="credential"><span class="credential__index">08</span><div><strong>Google Soft Skills Program</strong><em>PAFLA · Jul 2024</em></div></div>
+            <div class="credential"><span class="credential__index">09</span><div><strong>Certified Member</strong><em>Pakistan Freelancers Association · since Apr 2024</em></div></div>
           </div>
         </div>
       </div>
